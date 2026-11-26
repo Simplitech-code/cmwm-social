@@ -18,8 +18,24 @@
 - Instagram: EXACTLY 5 hashtags max (platform limit since Dec 2025), CTA "DM us". Mix: 1–2 local, 2 service, 1 brand #CanadasMostWantedMovers.
 - Do NOT invent facts: no prices, phone numbers, licences, insurance, years in business, reviews or service areas unless listed under "Confirmed facts".
 
-## Confirmed facts
-- (none yet — awaiting service area, target customers, phone/website, logo file)
+## Confirmed facts (from canadasmostwantedmovers.com, checked 2026-11-26)
+- Locally owned, based in Port Coquitlam, BC. Address: 2133 – 2850 Shaughnessy St, Port Coquitlam, BC V3C 6K5
+- Phone (778) 791-7391 · info@canadasmostwantedmovers.com · Free quote: canadasmostwantedmovers.com/quote
+- Open 7 days, 8am–8pm; weekend and evening moves available
+- Services: local moves (houses, townhomes, condos, apartments – Lower Mainland); long-distance (Okanagan, Vancouver Island, Northern BC, Western Canada); commercial/office moves incl. after-hours & weekends; full/partial packing + supplies (boxes, wrap, mattress covers, pads); senior moves/downsizing with senior discounts; junk removal (from $139/hr); secure short- and long-term storage
+- Service areas: Vancouver, Burnaby, Coquitlam, Port Coquitlam, Port Moody, New Westminster, North Vancouver, West Vancouver, Richmond, Surrey, Delta, White Rock, Langley, Maple Ridge, Pitt Meadows, Abbotsford, Chilliwack, Mission, Hope
+- Licensed and insured throughout BC; BBB A+ accredited; 4.8 Google rating; 98% customer satisfaction (site claim)
+- Crew experience averages 6+ years; clean modern fleet, multiple truck sizes, piano gear
+- Free no-obligation estimates (online, phone or video walkthrough); clear all-in quotes, no hidden fees; written booking confirmation
+- Peak season May–Sept and month-end: advise booking 1–2 weeks ahead
+- Taglines: "Moving day, handled." · "Your neighbours, not a call centre."
+- Target customers: homeowners, condo/apartment residents, businesses (office moves), seniors downsizing, families moving within or out of BC
+
+## Audience & timing
+- Lower Mainland / Fraser Valley, BC (Pacific time). Post at ~11:30 PT = 20:30 Africa/Lagos.
+- Local hashtag pool (use 1–2 per IG post, rotate): #VancouverMovers #LowerMainland #PortCoquitlam #Coquitlam #Burnaby #Surrey #Langley #TriCities #FraserValley #BCMovers
+- Rotate service focus across weeks: local, long-distance, office, packing, seniors, junk removal, storage.
+- Captions: end with a CTA using phone (778) 791-7391 and/or "free quote at canadasmostwantedmovers.com/quote" (FB); IG: "Link in bio / DM us / call (778) 791-7391".
 
 ## Hosting
 - Images go in YYYY-MM/ folders in this public repo; use
