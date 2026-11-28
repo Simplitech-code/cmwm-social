@@ -14,6 +14,7 @@
 
 ## Copy rules
 - Friendly, confident, local. Emojis sparingly. Short paragraphs.
+- Cadence: DAILY, 7 posts per week, 20:30 Africa/Lagos.
 - Facebook: 2–3 hashtags, CTA "Message us".
 - Instagram: EXACTLY 5 hashtags max (platform limit since Dec 2025), CTA "DM us". Mix: 1–2 local, 2 service, 1 brand #CanadasMostWantedMovers.
 - Do NOT invent facts: no prices, phone numbers, licences, insurance, years in business, reviews or service areas unless listed under "Confirmed facts".
