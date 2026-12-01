@@ -12,6 +12,12 @@
 - Layout families used so far: photo+headline (white), dark tips list (black), checklist (white), bold announcement (full red).
 - Real fleet photo: assets/trucks.jpg (low-res, from cover photo). Replace with originals when supplied.
 
+## Photo rules (from 2026-12-01: Steve wants REAL pictures, not text-only graphics)
+- Every post should be built around a real photo from photos/ (photo fills most of the canvas, short headline + brand bar overlaid, dark gradient for legibility).
+- Track which photo each post used in CONTENT_LOG.md; prefer photos not used in the last 2 weeks; when reusing, use a different crop/layout.
+- Text-only graphics: at most 1 per week (e.g. a tips list), and only if there aren't enough photos.
+- Never use stock photos of other moving companies, or photos with other brands' logos.
+
 ## Copy rules
 - Friendly, confident, local. Emojis sparingly. Short paragraphs.
 - Cadence: DAILY, 7 posts per week, 20:30 Africa/Lagos.
