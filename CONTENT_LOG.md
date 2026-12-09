@@ -22,3 +22,14 @@ apartment/condo moves, clear communication, Surrey, heavy boxes tip, book your d
 | 2026-12-08 20:30 | City spotlight: Burnaby | 2026-12/2026-12-08_city_burnaby.png | photos/fleet-yard-cover.jpg (crop x130, two truck fronts) |
 | 2026-12-09 20:30 | Service: office/commercial moves after hours & weekends | 2026-12/2026-12-09_office_moves.png | photos/fleet-yard-cover.jpg (crop x595, vans) |
 | 2026-12-10 20:30 | Tip: photograph cable setups before unplugging | 2026-12/2026-12-10_tip_photo_cables.png | photos/fleet-yard-cover.jpg (crop x300, truck front) |
+
+## Week of 2026-12-11 (all built on real photo; still only 1 photo available — new crops + new "wide" layout B)
+| Publish (Lagos time) | Topic | Image | Source photo |
+|---|---|---|---|
+| 2026-12-11 20:30 | Tip: pack holiday decor last-in, first-out | 2026-12/2026-12-11_tip_holiday_decor.png | photos/fleet-yard-cover.jpg (layout A, crop x60, pickup + two truck fronts) |
+| 2026-12-12 20:30 | Service: local moves (condo, townhome, house – Lower Mainland) | 2026-12/2026-12-12_local_moves.png | photos/fleet-yard-cover.jpg (layout B, crop x290, big truck) |
+| 2026-12-13 20:30 | Engagement: myth vs fact — quotes without a home visit (online/phone/video walkthrough) | 2026-12/2026-12-13_myth_video_estimate.png | photos/fleet-yard-cover.jpg (layout A, crop x450, truck box + GMC van) |
+| 2026-12-14 20:30 | City spotlight: Coquitlam | 2026-12/2026-12-14_city_coquitlam.png | photos/fleet-yard-cover.jpg (layout B, crop x0, yard + pickup + trucks) |
+| 2026-12-15 20:30 | Tip: measure big furniture and doorways before moving day | 2026-12/2026-12-15_tip_measure_doorways.png | photos/fleet-yard-cover.jpg (layout A, crop x690, vans) |
+| 2026-12-16 20:30 | Service: secure short- and long-term storage | 2026-12/2026-12-16_storage.png | photos/fleet-yard-cover.jpg (layout B, crop x640, vans) |
+| 2026-12-17 20:30 | Trust: locally owned in Port Coquitlam — "Your neighbours, not a call centre" | 2026-12/2026-12-17_trust_local_owned.png | photos/fleet-yard-cover.jpg (layout A, crop x175, two trucks) |
