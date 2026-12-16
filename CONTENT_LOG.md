@@ -33,3 +33,14 @@ apartment/condo moves, clear communication, Surrey, heavy boxes tip, book your d
 | 2026-12-15 20:30 | Tip: measure big furniture and doorways before moving day | 2026-12/2026-12-15_tip_measure_doorways.png | photos/fleet-yard-cover.jpg (layout A, crop x690, vans) |
 | 2026-12-16 20:30 | Service: secure short- and long-term storage | 2026-12/2026-12-16_storage.png | photos/fleet-yard-cover.jpg (layout B, crop x640, vans) |
 | 2026-12-17 20:30 | Trust: locally owned in Port Coquitlam — "Your neighbours, not a call centre" | 2026-12/2026-12-17_trust_local_owned.png | photos/fleet-yard-cover.jpg (layout A, crop x175, two trucks) |
+
+## Week of 2026-12-18 (all built on real photo; still only 1 photo available — new crops + new "red panel" layout C)
+| Publish (Lagos time) | Topic | Image | Source photo |
+|---|---|---|---|
+| 2026-12-18 20:30 | Tip: defrost the freezer a day before moving | 2026-12/2026-12-18_tip_defrost_freezer.png | photos/fleet-yard-cover.jpg (layout A, crop x340, big truck) |
+| 2026-12-19 20:30 | Service: piano moves (piano gear) | 2026-12/2026-12-19_piano_moves.png | photos/fleet-yard-cover.jpg (layout C, crop x250, two trucks) |
+| 2026-12-20 20:30 | City spotlight: Langley | 2026-12/2026-12-20_city_langley.png | photos/fleet-yard-cover.jpg (layout B, crop x420, big truck + GMC van) |
+| 2026-12-21 20:30 | Trust: crew experience averages 6+ years | 2026-12/2026-12-21_trust_crew_experience.png | photos/fleet-yard-cover.jpg (layout A, crop x100, two truck fronts) |
+| 2026-12-22 20:30 | Tip: save sturdy holiday boxes and wrap for packing | 2026-12/2026-12-22_tip_save_gift_boxes.png | photos/fleet-yard-cover.jpg (layout C, crop x560, vans) |
+| 2026-12-23 20:30 | Service: partial packing (just the rooms you dread) | 2026-12/2026-12-23_partial_packing.png | photos/fleet-yard-cover.jpg (layout B, crop x150, two trucks) |
+| 2026-12-24 20:30 | Engagement: happy holidays — where will home be in 2027? | 2026-12/2026-12-24_holiday_question.png | photos/fleet-yard-cover.jpg (layout C, crop x0, yard + pickup + trucks) |
