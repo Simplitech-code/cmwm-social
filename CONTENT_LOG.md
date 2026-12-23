@@ -44,3 +44,14 @@ apartment/condo moves, clear communication, Surrey, heavy boxes tip, book your d
 | 2026-12-22 20:30 | Tip: save sturdy holiday boxes and wrap for packing | 2026-12/2026-12-22_tip_save_gift_boxes.png | photos/fleet-yard-cover.jpg (layout C, crop x560, vans) |
 | 2026-12-23 20:30 | Service: partial packing (just the rooms you dread) | 2026-12/2026-12-23_partial_packing.png | photos/fleet-yard-cover.jpg (layout B, crop x150, two trucks) |
 | 2026-12-24 20:30 | Engagement: happy holidays — where will home be in 2027? | 2026-12/2026-12-24_holiday_question.png | photos/fleet-yard-cover.jpg (layout C, crop x0, yard + pickup + trucks) |
+
+## Week of 2026-12-25 (all built on real photo; still only 1 photo available — new crops + new "split" layout D)
+| Publish (Lagos time) | Topic | Image | Source photo |
+|---|---|---|---|
+| 2026-12-25 20:30 | Trust: licensed and insured throughout BC (Merry Christmas) | 2026-12/2026-12-25_trust_licensed_insured.png | photos/fleet-yard-cover.jpg (layout A, crop x480, truck box + GMC van) |
+| 2026-12-26 20:30 | Tip: use towels and linens as free padding | 2026-12/2026-12-26_tip_towels_padding.png | photos/fleet-yard-cover.jpg (layout C, crop x380, big truck + GMC van) |
+| 2026-12-27 20:30 | Service: junk removal — post-holiday clear-out (from $139/hr) | 2026-12/2026-12-27_junk_removal.png | photos/fleet-yard-cover.jpg (layout B, crop x600, vans) |
+| 2026-12-28 20:30 | City spotlight: Port Moody | 2026-12/2026-12-28_city_port_moody.png | photos/fleet-yard-cover.jpg (layout D, left half + right half stacked) |
+| 2026-12-29 20:30 | Engagement: myth vs fact — winter is a bad time to move (peak is May–Sept) | 2026-12/2026-12-29_myth_winter_moves.png | photos/fleet-yard-cover.jpg (layout A, crop x200, two truck fronts) |
+| 2026-12-30 20:30 | Service: senior moves / downsizing (senior discounts) | 2026-12/2026-12-30_senior_moves.png | photos/fleet-yard-cover.jpg (layout C, crop x120, two trucks + pickup) |
+| 2026-12-31 20:30 | Tip: keep key documents and valuables with you, not on the truck | 2026-12/2026-12-31_tip_keep_documents.png | photos/fleet-yard-cover.jpg (layout B, crop x330, big truck) |
