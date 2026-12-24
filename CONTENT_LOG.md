@@ -50,12 +50,13 @@ apartment/condo moves, clear communication, Surrey, heavy boxes tip, book your d
 |---|---|---|---|
 | 2026-12-25 20:30 | Trust: licensed and insured throughout BC (Merry Christmas) | 2026-12/2026-12-25_trust_licensed_insured.png | photos/fleet-yard-cover.jpg (layout A, crop x480, truck box + GMC van) |
 | 2026-12-26 20:30 | Tip: use towels and linens as free padding | 2026-12/2026-12-26_tip_towels_padding.png | photos/fleet-yard-cover.jpg (layout C, crop x380, big truck + GMC van) |
-| 2026-12-27 20:30 | Service: junk removal, interactive "what goes first? 1/2/3" (from $139/hr) | 2026-12/2026-12-27_junk_removal.png (Reel draft held: 2026-12-27_reel_junk_removal.mp4) | photos/fleet-yard-cover.jpg (layout B, crop x600, vans) |
+| 2026-12-27 20:30 | REEL (voiced) — Service: junk removal, interactive "what goes first? 1/2/3" (from $139/hr) | 2026-12/2026-12-27_junk_removal.png (Reel draft held: 2026-12-27_reel_junk_removal.mp4) | photos/fleet-yard-cover.jpg (layout B, crop x600, vans) |
 | 2026-12-28 20:30 | City spotlight: Port Moody | 2026-12/2026-12-28_city_port_moody.png | photos/fleet-yard-cover.jpg (layout D, left half + right half stacked) |
-| 2026-12-29 20:30 | Engagement: myth vs fact, would you move in winter? yes/no (peak is May–Sept) | 2026-12/2026-12-29_myth_winter_moves.png (Reel draft held) | photos/fleet-yard-cover.jpg (layout A, crop x200, two truck fronts) |
+| 2026-12-29 20:30 | REEL (voiced) — Engagement: myth vs fact, would you move in winter? yes/no (peak is May–Sept) | 2026-12/2026-12-29_myth_winter_moves.png (Reel draft held) | photos/fleet-yard-cover.jpg (layout A, crop x200, two truck fronts) |
 | 2026-12-30 20:30 | Service: senior moves / downsizing (senior discounts) | 2026-12/2026-12-30_senior_moves.png | photos/fleet-yard-cover.jpg (layout C, crop x120, two trucks + pickup) |
-| 2026-12-31 20:30 | Tip: keep key documents with you + "which month are you moving in 2027?" | 2026-12/2026-12-31_tip_keep_documents.png (Reel draft held) | photos/fleet-yard-cover.jpg (layout B, crop x330, big truck) |
+| 2026-12-31 20:30 | REEL (voiced) — Tip: keep key documents with you + "which month are you moving in 2027?" | 2026-12/2026-12-31_tip_keep_documents.png (Reel draft held) | photos/fleet-yard-cover.jpg (layout B, crop x330, big truck) |
 
 Note 2026-12-24: Dec 27, 29, 31 converted to interactive Reels (IG music: Quirky Worky / New Skills / Crystal Clear; FB reels silent). Steve: no likes/comments so far (FB reach ~5/post, IG ~3/post over 30 days) — mix photo posts and Reels every week.
 Update 2026-12-24: Steve wants to see Reels first and wants a voiceover — Dec 27/29/31 reverted to photo posts (interactive captions kept). Reels on hold.
 Reel drafts v2 (2026-12-24, voiced with Kokoro am_michael, awaiting Steve's approval): 2026-12/2026-12-27_reel_junk_removal.mp4, 2026-12-29_reel_myth_winter.mp4, 2026-12-31_reel_new_year.mp4. Stock clips (Pexels, free licence): 7205515, 7463923, 8293021, 7347876, 7464021, 7463924 (https://www.pexels.com/video/<id>/); CTA segment uses photos/fleet-yard-cover.jpg.
+Update 2026-12-24: Steve approved voiced Reels — Dec 27/29/31 now scheduled as voiced Reels (FB+IG, IG music at 25%). Captions rewritten to push quotes (DM "QUOTE" / quote link).

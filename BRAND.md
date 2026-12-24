@@ -51,10 +51,15 @@
   https://raw.githubusercontent.com/Simplitech-code/cmwm-social/main/<path> as the Buffer asset URL.
 
 ## Reels & engagement (from 2026-12-24 — Steve: posts get no likes/comments; mix photo posts with video)
-- STATUS: Reels ON HOLD. Steve wants to approve the format first and wants a VOICEOVER (someone speaking). Until this line says "Reels approved", schedule photo posts only; build Reel drafts but do not schedule them.
-- Voiceover: Steve chose an AI voice (2026-12-24). Use Piper TTS (`pip install --break-system-packages piper-tts`, voice en_US-ryan-high or en_US-lessac-high from huggingface rhasspy/piper-voices). Needs huggingface.co, cdn-lfs.huggingface.co, cas-bridge.xethub.hf.co allowed in Claude Settings > Capabilities — if still blocked, report it and do not post Reels. Write a ~25-word script per Reel matching the 3 text phases; mix voice over the silent track (music is added in Buffer on Instagram, keep voice at full volume).
+- STATUS: Reels approved (Steve, 2026-12-24). Every week: 3 voiced Reels + 4 photo posts, alternating days. Use tools/render_reels_v2.py (stock clips of people for the hook + options segments, real fleet photo for the CTA segment; Kokoro voice am_michael via tools/make_voice.py; voice also says the phone number). IG Reels: add an upbeat instrumental from search_instagram_audio with audioVolume 25, videoVolume 100 so the voice stays clear. FB: type reel.
+- Voiceover: Kokoro TTS (pip install --break-system-packages kokoro-onnx soundfile; model files from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ kokoro-v1.0.onnx + voices-v1.0.bin into /home/claude/voices). Normalise final audio with loudnorm I=-15.
 - Every week: 3 Reels + 4 photo posts, alternating days (e.g. Sat, Mon, Wed = Reel). Post Reels to BOTH IG (type reel, shouldShareToFeed true, upbeat instrumental from search_instagram_audio) and FB (type reel).
 - Reels: 1080x1920, ~12 s, with voiceover once available (see STATUS). Built with tools/render_reels.py: 3 text phases (hook question -> options/answer -> "comment below") over a panning real photo, brand + phone underneath. Use real job video clips from photos/ (or a videos/ folder) when Steve supplies them; show people only with consent.
 - Make every post interactive: end each caption with an easy one-tap question (comment 1/2/3, yes/no, this-or-that, pick an emoji).
 - Keep image text minimal so posts look less like ads.
 - Buffer: attach media by URL in create_post/edit_post assets ({video:{url,...}} works); upload_asset currently lacks permission.
+
+## Goal: new customers, quotes and jobs (Steve, 2026-12-24)
+- Every caption must drive a quote. FB: "👉 Get your free quote: canadasmostwantedmovers.com/quote" + "📞 (778) 791-7391 · Open 7 days, 8am–8pm". IG: "📩 DM us \"QUOTE\" or call (778) 791-7391. Link in bio." Plus the interactive question.
+- Hashtags for discovery (people searching for movers): IG exactly 5 = 1 big searchable (#VancouverMovers or #MovingCompany) + 1 local city/area (#Surrey #Burnaby #Coquitlam #Langley #FraserValley #LowerMainland #TriCities…) + 2 topic (#JunkRemoval #PackingTips #MovingDay #MovingTips #OfficeMove #SeniorMoves #Storage…) + #CanadasMostWantedMovers. FB 3: #VancouverMovers/#MovingCompany + local + topic. Rotate; don't repeat the identical set two days in a row.
+- At least 1 post a week that is a direct booking nudge (e.g. "Moving in January/February? Book a free video walkthrough estimate") using only confirmed facts — no invented discounts or deals.
