@@ -47,3 +47,10 @@
 ## Hosting
 - Images go in YYYY-MM/ folders in this public repo; use
   https://raw.githubusercontent.com/Simplitech-code/cmwm-social/main/<path> as the Buffer asset URL.
+
+## Reels & engagement (from 2026-12-24 — Steve: posts get no likes/comments; mix photo posts with video)
+- Every week: 3 Reels + 4 photo posts, alternating days (e.g. Sat, Mon, Wed = Reel). Post Reels to BOTH IG (type reel, shouldShareToFeed true, upbeat instrumental from search_instagram_audio) and FB (type reel).
+- Reels: 1080x1920, ~12 s, NO voiceover. Built with tools/render_reels.py: 3 text phases (hook question -> options/answer -> "comment below") over a panning real photo, brand + phone underneath. Use real job video clips from photos/ (or a videos/ folder) when Steve supplies them; show people only with consent.
+- Make every post interactive: end each caption with an easy one-tap question (comment 1/2/3, yes/no, this-or-that, pick an emoji).
+- Keep image text minimal so posts look less like ads.
+- Buffer: attach media by URL in create_post/edit_post assets ({video:{url,...}} works); upload_asset currently lacks permission.
