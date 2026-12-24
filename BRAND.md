@@ -17,6 +17,8 @@
 - Track which photo each post used in CONTENT_LOG.md; prefer photos not used in the last 2 weeks; when reusing, use a different crop/layout.
 - Text-only graphics: at most 1 per week (e.g. a tips list), and only if there aren't enough photos.
 - Never use stock photos of other moving companies, or photos with other brands' logos.
+- From 2026-12-24 Steve approved FREE STOCK photos/videos (Pexels, Unsplash, Pixabay — free commercial licence, no attribution required) to add variety and people. Rules: no visible logos/brand names/other movers' trucks; prefer Lower Mainland/BC-looking scenes; use them for tips, engagement and general posts; never caption a stock photo as "our crew", "our team" or a real customer — those claims only go on real company photos. Mix about half real photos and half stock each week. Log the source URL in CONTENT_LOG.md. No AI-generated "real-looking" people presented as staff or customers.
+- Network: these hosts must be allowed in Claude Settings > Capabilities for runs to download them: images.pexels.com, videos.pexels.com, www.pexels.com, images.unsplash.com, cdn.pixabay.com, pixabay.com. If blocked, fall back to photos/ and report it.
 
 ## Copy rules
 - Friendly, confident, local. Emojis sparingly. Short paragraphs.
@@ -50,7 +52,7 @@
 
 ## Reels & engagement (from 2026-12-24 — Steve: posts get no likes/comments; mix photo posts with video)
 - STATUS: Reels ON HOLD. Steve wants to approve the format first and wants a VOICEOVER (someone speaking). Until this line says "Reels approved", schedule photo posts only; build Reel drafts but do not schedule them.
-- Voiceover: natural AI voices are blocked by this environment's network settings (huggingface.co, speech.platform.bing.com). Options sent to Steve 2026-12-24: (a) Steve/crew records lines on a phone into voiceover/ (preferred), or (b) allow huggingface.co so an open-source voice can be used.
+- Voiceover: Steve chose an AI voice (2026-12-24). Use Piper TTS (`pip install --break-system-packages piper-tts`, voice en_US-ryan-high or en_US-lessac-high from huggingface rhasspy/piper-voices). Needs huggingface.co, cdn-lfs.huggingface.co, cas-bridge.xethub.hf.co allowed in Claude Settings > Capabilities — if still blocked, report it and do not post Reels. Write a ~25-word script per Reel matching the 3 text phases; mix voice over the silent track (music is added in Buffer on Instagram, keep voice at full volume).
 - Every week: 3 Reels + 4 photo posts, alternating days (e.g. Sat, Mon, Wed = Reel). Post Reels to BOTH IG (type reel, shouldShareToFeed true, upbeat instrumental from search_instagram_audio) and FB (type reel).
 - Reels: 1080x1920, ~12 s, with voiceover once available (see STATUS). Built with tools/render_reels.py: 3 text phases (hook question -> options/answer -> "comment below") over a panning real photo, brand + phone underneath. Use real job video clips from photos/ (or a videos/ folder) when Steve supplies them; show people only with consent.
 - Make every post interactive: end each caption with an easy one-tap question (comment 1/2/3, yes/no, this-or-that, pick an emoji).
