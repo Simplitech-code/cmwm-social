@@ -49,8 +49,10 @@
   https://raw.githubusercontent.com/Simplitech-code/cmwm-social/main/<path> as the Buffer asset URL.
 
 ## Reels & engagement (from 2026-12-24 — Steve: posts get no likes/comments; mix photo posts with video)
+- STATUS: Reels ON HOLD. Steve wants to approve the format first and wants a VOICEOVER (someone speaking). Until this line says "Reels approved", schedule photo posts only; build Reel drafts but do not schedule them.
+- Voiceover: natural AI voices are blocked by this environment's network settings (huggingface.co, speech.platform.bing.com). Options sent to Steve 2026-12-24: (a) Steve/crew records lines on a phone into voiceover/ (preferred), or (b) allow huggingface.co so an open-source voice can be used.
 - Every week: 3 Reels + 4 photo posts, alternating days (e.g. Sat, Mon, Wed = Reel). Post Reels to BOTH IG (type reel, shouldShareToFeed true, upbeat instrumental from search_instagram_audio) and FB (type reel).
-- Reels: 1080x1920, ~12 s, NO voiceover. Built with tools/render_reels.py: 3 text phases (hook question -> options/answer -> "comment below") over a panning real photo, brand + phone underneath. Use real job video clips from photos/ (or a videos/ folder) when Steve supplies them; show people only with consent.
+- Reels: 1080x1920, ~12 s, with voiceover once available (see STATUS). Built with tools/render_reels.py: 3 text phases (hook question -> options/answer -> "comment below") over a panning real photo, brand + phone underneath. Use real job video clips from photos/ (or a videos/ folder) when Steve supplies them; show people only with consent.
 - Make every post interactive: end each caption with an easy one-tap question (comment 1/2/3, yes/no, this-or-that, pick an emoji).
 - Keep image text minimal so posts look less like ads.
 - Buffer: attach media by URL in create_post/edit_post assets ({video:{url,...}} works); upload_asset currently lacks permission.
