@@ -58,3 +58,4 @@ apartment/condo moves, clear communication, Surrey, heavy boxes tip, book your d
 
 Note 2026-12-24: Dec 27, 29, 31 converted to interactive Reels (IG music: Quirky Worky / New Skills / Crystal Clear; FB reels silent). Steve: no likes/comments so far (FB reach ~5/post, IG ~3/post over 30 days) — mix photo posts and Reels every week.
 Update 2026-12-24: Steve wants to see Reels first and wants a voiceover — Dec 27/29/31 reverted to photo posts (interactive captions kept). Reels on hold.
+Reel drafts v2 (2026-12-24, voiced with Kokoro am_michael, awaiting Steve's approval): 2026-12/2026-12-27_reel_junk_removal.mp4, 2026-12-29_reel_myth_winter.mp4, 2026-12-31_reel_new_year.mp4. Stock clips (Pexels, free licence): 7205515, 7463923, 8293021, 7347876, 7464021, 7463924 (https://www.pexels.com/video/<id>/); CTA segment uses photos/fleet-yard-cover.jpg.
